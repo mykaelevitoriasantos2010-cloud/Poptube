@@ -3,6 +3,12 @@ body {
 }
 .video-card {
   border-radius: 12px;
+  overflow: hidden;
+  background-color: #202020;
   box-shadow: 0 2px 8px #00000040;
+  transition: transform 0.3s ease;
+}
 
+.video-card:hover {
+transform: scale(1.03);
 }
